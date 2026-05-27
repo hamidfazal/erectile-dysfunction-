@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sexual Dysfunction in Clinical Practice | Dr. Hamid Fazal</title>
+    <style>
+        :root {
+            --primary-color: #1e3a8a;
+            --secondary-color: #0d9488;
+            --text-color: #334155;
+            --bg-color: #f8fafc;
+            --sidebar-bg: #ffffff;
+            --border-color: #e2e8f0;
+            --accent-bg: #f0fdfa;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Container Layout */
+        .container {
+            display: flex;
+            flex-direction: column;
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+            padding: 20px;
+            gap: 30px;
+        }
+
+        @media (min-width: 768px) {
+            .container {
+                flex-direction: row-reverse;
+                align-items: flex-start;
+                padding: 40px 20px;
+            }
+        }
+
+        /* Profile Sidebar */
+        .sidebar {
+            background: var(--sidebar-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+
+        @media (min-width: 768px) {
+            .sidebar {
+                width: 35%;
+                position: sticky;
+                top: 40px;
+            }
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--secondary-color);
+            margin-bottom: 20px;
+        }
+
+        .profile-name {
+            color: var(--primary-color);
+            font-size: 1.4rem;
+            margin-bottom: 5px;
+        }
+
+        .profile-titles {
+            font-size: 0.9rem;
+            color: #64748b;
+            font-weight: 600;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .profile-bio {
+            font-size: 0.95rem;
+            text-align: justify;
+            color: #475569;
+            border-top: 1px solid var(--border-color);
+            padding-top: 15px;
+        }
+
+        /* Main Content Area */
+        .main-content {
+            background: #ffffff;
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+
+        @media (min-width: 768px) {
+            .main-content {
+                width: 65%;
+            }
+        }
+
+        /* Typography & Content Styling */
+        h1 {
+            color: var(--primary-color);
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            border-bottom: 3px solid var(--secondary-color);
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 1.6rem;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 5px;
+        }
+
+        h3 {
+            color: var(--secondary-color);
+            font-size: 1.2rem;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        h4 {
+            color: #1e293b;
+            font-size: 1.05rem;
+            margin-top: 15px;
+            margin-bottom: 5px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #334155;
+        }
+
+        ul, ol {
+            margin-bottom: 25px;
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* Callout Box / Blockquote Styles */
+        .callout-box {
+            background-color: var(--accent-bg);
+            border-left: 4px solid var(--secondary-color);
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .danger-box {
+            background-color: #fef2f2;
+            border-left: 4px solid #ef4444;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+            color: #991b1b;
+            font-weight: bold;
+        }
+
+        .case-box {
+            background-color: #f8fafc;
+            border: 1px dashed #cbd5e1;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 8px;
+        }
+
+        /* Grid elements for categories */
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+
+        @media (min-width: 600px) {
+            .grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .grid-card {
+            background: #f8fafc;
+            padding: 15px;
+            border-radius: 6px;
+            border: 1px solid var(--border-color);
+        }
+
+        .grid-card h4 {
+            margin-top: 0;
+            color: var(--primary-color);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: auto;
+            color: #64748b;
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border-color);
+            background: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <aside class="sidebar">
+            <img src="https://i.ibb.co/1tQ5DG7W/1776180140383.png" alt="Dr. Hamid Fazal" class="profile-img">
+            <h2 class="profile-name">Dr. Hamid Fazal</h2>
+            <div class="profile-titles">MBBS, MD (USA), PGD (Nutrition)</div>
+            <p class="profile-bio">
+                A physician working at the intersection of chronic disease and mental health. He has experience in ICU medicine, CKD and dialysis care, and served for four years as OPD In-charge managing patients with chronic kidney disease, diabetes, and hypertension. He is also involved in psychiatry community outreach services, including care for patients with neurodevelopmental and neurocognitive disorders such as epilepsy, cerebral palsy, intellectual disability, and behavioral conditions. His clinical and academic interests include neuropsychiatry, cognitive aging, dementia, nutrition in chronic disease, and psychiatric manifestations of chronic medical illnesses. He is passionate about leveraging AI-assisted tools and evidence-based approaches to develop accessible medical education resources for clinicians, students, and healthcare professionals worldwide, while working toward expanding community support services for special-needs children.
+            </p>
+        </aside>
+
+        <main class="main-content">
+            <h1>Sexual Dysfunction in Clinical Practice</h1>
+            
+            <h2>Introduction</h2>
+            <p>Sexual dysfunction is a common but underdiagnosed clinical problem affecting both men and women across all age groups. It significantly impacts quality of life, relationships, self-esteem, and mental health. Physicians often avoid discussing sexual health due to time constraints, cultural barriers, embarrassment, or lack of training. However, many patients expect clinicians to initiate the conversation.</p>
+            
+            <p>Sexual dysfunction may be:</p>
+            <ul>
+                <li>Primary or secondary</li>
+                <li>Lifelong or acquired</li>
+                <li>Generalized or situational</li>
+                <li>Organic, psychogenic, or mixed</li>
+            </ul>
+            <p>A biopsychosocial approach is essential for proper evaluation and management.</p>
+
+            <h2>Normal Human Sexual Response Cycle</h2>
+            <h3>Masters & Johnson Model</h3>
+            <ol>
+                <li><strong>Desire (libido):</strong> The psychological drive and motivation for sexual activity.</li>
+                <li><strong>Arousal:</strong> Subjective excitement accompanied by physiological changes (vasocongestion).</li>
+                <li><strong>Plateau:</strong> Intensification of sexual arousal immediately preceding orgasm.</li>
+                <li><strong>Orgasm:</strong> Neuromuscular release of sexual tension.</li>
+                <li><strong>Resolution:</strong> Return of the body to its pre-aroused state.</li>
+            </ol>
+            <p><em>Disruption at any stage may result in dysfunction.</em></p>
+
+            <h2>Epidemiology</h2>
+            <ul>
+                <li>Erectile dysfunction (ED) affects up to 50% of men above 40 years.</li>
+                <li>Female sexual dysfunction prevalence ranges between 30–50%.</li>
+                <li>Depression and anxiety strongly correlate with sexual problems.</li>
+                <li>SSRIs are among the most common medication-related causes.</li>
+                <li>Diabetes, obesity, hypertension, and cardiovascular disease are major contributors.</li>
+            </ul>
+
+            <h2>Classification of Sexual Dysfunction</h2>
+            <div class="grid">
+                <div class="grid-card">
+                    <h4>Male Sexual Disorders</h4>
+                    <ul>
+                        <li><strong>Erectile Dysfunction (ED):</strong> Persistent inability to attain or maintain an erection sufficient for intercourse.</li>
+                        <li><strong>Premature Ejaculation (PE):</strong> Ejaculation occurring earlier than desired with minimal stimulation.</li>
+                        <li><strong>Delayed Ejaculation:</strong> Marked delay or inability to ejaculate.</li>
+                        <li><strong>Male Hypoactive Sexual Desire Disorder:</strong> Reduced libido causing distress.</li>
+                    </ul>
+                </div>
+                <div class="grid-card">
+                    <h4>Female Sexual Disorders</h4>
+                    <ul>
+                        <li><strong>Female Sexual Interest/Arousal Disorder:</strong> Reduced desire, arousal, or responsiveness.</li>
+                        <li><strong>Female Orgasmic Disorder:</strong> Delayed, infrequent, or absent orgasm.</li>
+                        <li><strong>Genito-Pelvic Pain/Penetration Disorder:</strong> Includes dyspareunia and vaginismus.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h2>Causes of Sexual Dysfunction</h2>
+            <h3>Organic Causes</h3>
+            <ul>
+                <li><strong>Endocrine:</strong> Diabetes mellitus, hypogonadism, hyperprolactinemia, thyroid disorders, and PCOS.</li>
+                <li><strong>Neurological:</strong> Stroke, multiple sclerosis, Parkinson disease, and spinal cord injury.</li>
+                <li><strong>Cardiovascular:</strong> Hypertension, atherosclerosis, and heart failure.</li>
+                <li><strong>Urological/Gynecological:</strong> Prostate disease, pelvic surgery, and endometriosis.</li>
+                <li><strong>Substance Use:</strong> Alcohol, smoking, opioids, and cannabis.</li>
+            </ul>
+
+            <h3>Psychiatric Causes</h3>
+            <ul>
+                <li>Depression and anxiety disorders</li>
+                <li>Post-Traumatic Stress Disorder (PTSD)</li>
+                <li>Relationship conflicts & performance anxiety</li>
+                <li>Trauma history</li>
+            </ul>
+
+            <h2>Medication-Induced Sexual Dysfunction</h2>
+            <ul>
+                <li><strong>Antidepressants:</strong> Especially SSRIs (Fluoxetine, Sertraline, Paroxetine).</li>
+                <li><strong>Antipsychotics:</strong> Especially prolactin-elevating agents (Risperidone, Haloperidol).</li>
+                <li><strong>Antihypertensives:</strong> Beta blockers, Thiazides.</li>
+                <li><strong>Others:</strong> Oral contraceptives, Finasteride, Opioids.</li>
+            </ul>
+
+            <h2>Clinical Assessment</h2>
+            <h3>Step 1: Create a Comfortable Environment</h3>
+            <p>Use open-ended questions:</p>
+            <div class="callout-box">
+                <p><em>“Many medical conditions affect sexual health. Have you noticed any concerns?”</em></p>
+                <p><em>“Are you satisfied with your sexual life?”</em></p>
+            </div>
+            <p>Avoid judgmental language at all times.</p>
+
+            <h3>Step 2: Detailed Sexual History</h3>
+            <p><strong>Important Areas to Explore:</strong></p>
+            <ul>
+                <li>Onset and duration (Situational vs generalized)</li>
+                <li>Libido, Arousal, Orgasm, and Pain parameters</li>
+                <li>Relationship issues and history</li>
+                <li>Masturbation history and pornography use</li>
+                <li>Comprehensive medication and substance use matrix</li>
+            </ul>
+
+            <h3>Physical Examination</h3>
+            <div class="grid">
+                <div class="grid-card">
+                    <h4>Male Examination</h4>
+                    <ul>
+                        <li>Blood pressure, BMI, and waist circumference</li>
+                        <li>Secondary sexual characteristics</li>
+                        <li>Penile abnormalities & testicular examination</li>
+                    </ul>
+                </div>
+                <div class="grid-card">
+                    <h4>Female Examination</h4>
+                    <ul>
+                        <li>Pelvic examination if clinically indicated</li>
+                        <li>Signs of estrogen deficiency / Vaginal atrophy</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>Investigations</h3>
+            <p><strong>Basic Workup:</strong> Fasting glucose/HbA1c, Lipid profile, Testosterone level, Prolactin, TSH, CBC, and Liver/Renal function tests.</p>
+            <p><strong>Optional Tests:</strong> Nocturnal penile tumescence testing, Penile Doppler ultrasound.</p>
+
+            <h2>Erectile Dysfunction (ED)</h2>
+            <p><strong>Major Risk Factors:</strong> Diabetes, Hypertension, Smoking, Obesity, Depression, and Cardiovascular disease. <em>Note: ED may serve as an early marker of hidden vascular disease.</em></p>
+
+            <h3>Management of Erectile Dysfunction</h3>
+            <h4>1. Lifestyle Modification</h4>
+            <ul>
+                <li>Weight reduction & regular aerobic exercise</li>
+                <li>Smoking cessation and reduced alcohol intake</li>
+                <li>Sleep optimization</li>
+            </ul>
+
+            <h4>2. First-Line Pharmacotherapy (PDE-5 Inhibitors)</h4>
+            <ul>
+                <li><strong>Common Drugs:</strong> Sildenafil, Tadalafil, Vardenafil.</li>
+                <li><strong>Mechanism:</strong> Increase nitric oxide-mediated vasodilation.</li>
+                <li><strong>Patient Counseling:</strong> Requires active sexual stimulation to work. Avoid heavy fatty meals with sildenafil. Tadalafil features a significantly longer therapeutic window.</li>
+            </ul>
+            <div class="danger-box">
+                CONTRAINDICATION: DO NOT combine PDE-5 inhibitors with nitrates due to severe acute hypotension risk.
+            </div>
+
+            <h4>3. Testosterone Replacement</h4>
+            <p>Indicated <em>only</em> in laboratory-confirmed hypogonadism cases via Gel, Injection, or Patch delivery. Monitor PSA, Hematocrit, and Lipids closely.</p>
+
+            <h2>Premature Ejaculation (PE)</h2>
+            <p>Can be classified as <strong>Lifelong</strong> or <strong>Acquired</strong>.</p>
+            <ul>
+                <li><strong>Behavioral Techniques:</strong> Stop-start technique, Squeeze technique.</li>
+                <li><strong>Pharmacotherapy:</strong> SSRIs (Dapoxetine, Paroxetine) or Topical Anesthetics (Lidocaine-prilocaine cream).</li>
+            </ul>
+
+            <h2>Female Sexual Dysfunction</h2>
+            <p><strong>Common Contributors:</strong> Relationship challenges, menopause, depression, underlying trauma, and co-existing chronic illness.</p>
+            
+            <h3>Management Framework</h3>
+            <ul>
+                <li><strong>Non-Pharmacological:</strong> Comprehensive psychoeducation, couples therapy, Cognitive Behavioral Therapy (CBT), and sensate focus exercises.</li>
+                <li><strong>Pharmacological Options:</strong> Vaginal Lubricants (for dyspareunia/dryness), Hormonal Therapy (vaginal estrogen in postmenopausal atrophy, off-label testosterone), or FDA-approved medications like Flibanserin and Bremelanotide.</li>
+            </ul>
+
+            <h2>Antidepressant-Induced Sexual Dysfunction</h2>
+            <p>Commonly manifests as reduced libido, delayed orgasm, erectile dysfunction, or anorgasmia.</p>
+            <p><strong>Management Strategies:</strong></p>
+            <ol>
+                <li><strong>Wait and Observe:</strong> Symptoms may spontaneously improve over several weeks.</li>
+                <li><strong>Dose Reduction:</strong> Taper safely if clinical stability allows.</li>
+                <li><strong>Switch Antidepressant:</strong> Shift to lower-risk options such as Bupropion or Mirtazapine.</li>
+                <li><strong>Add-On Therapy:</strong> PDE-5 inhibitors in male patients.</li>
+            </ol>
+
+            <h2>Special Populations & Modalities</h2>
+            <ul>
+                <li><strong>Diabetes Mellitus:</strong> Very common due to combined neuropathy, endothelial dysfunction, and associated depression. Requires aggressive metabolic control.</li>
+                <li><strong>Cardiovascular Disease:</strong> Sexual activity is generally safe in stable cardiac disease. Exercise caution post-recent MI, unstable angina, or severe heart failure.</li>
+                <li><strong>Elderly Patients:</strong> Remains vitally important. Never assume the absence of sexual concerns based purely on patient age.</li>
+            </ul>
+
+            <h3>Psychological & Relationship Therapy</h3>
+            <p>Crucial modalities include Cognitive Behavioral Therapy (CBT), dedicated couples therapy, classic sex therapy, and mindfulness-based interventions.</p>
+
+            <div class="callout-box">
+                <h4>Communication Pearls for Physicians</h4>
+                <ul>
+                    <li>Normalize discussion and utilize neutral, clear phrasing.</li>
+                    <li>Avoid making raw assumptions regarding orientation or activity preferences.</li>
+                    <li>Always ask permission before moving to sensitive examination elements.</li>
+                    <li><em>Example: “Sexual side effects are common with this medication. Please let me know if they occur.”</em></li>
+                </ul>
+            </div>
+
+            <h2>Red Flags Requiring Referral</h2>
+            <ul>
+                <li>Severe, unexplained endocrine abnormalities</li>
+                <li>Penile deformity (e.g., Peyronie disease)</li>
+                <li>Suspected pelvic or reproductive system malignancy</li>
+                <li>Severe underlying trauma history or complex psychiatric illnesses</li>
+                <li>Treatment-resistant variants of dysfunction</li>
+            </ul>
+
+            <div class="case-box">
+                <h3>Suggested Case Study for Discussion</h3>
+                <p><strong>Case:</strong> A 45-year-old diabetic hypertensive male currently on an SSRI, Beta blocker, and Metformin presents with an 8-month progressive history of erectile dysfunction.</p>
+                <p><strong>Discussion Points for Rounds:</strong> Differential diagnosis prioritization; Comprehensive medication review; Complete cardiovascular risk assessment; Serum testosterone evaluation; Targeted lifestyle interventions; and PDE-5 inhibitor eligibility screening.</p>
+            </div>
+
+            <h2>Key Clinical Pearls</h2>
+            <ul>
+                <li>Sexual dysfunction is almost always multifactorial.</li>
+                <li>Always review the patient's complete prescription ledger first.</li>
+                <li>ED often acts as a reliable predictor of cardiovascular progression.</li>
+                <li>Many patients show marked improvement through basic counseling and structured reassurance alone.</li>
+            </ul>
+
+            <h2>Conclusion</h2>
+            <p>Sexual dysfunction is highly prevalent yet frequently overlooked in routine clinical practice. Effective management requires empathetic communication, systematic evaluation, and a multidisciplinary biopsychosocial approach. Addressing sexual health can significantly improve patient well-being, relationships, adherence to treatment, and overall quality of life.</p>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Dr. Hamid Fazal. Educational Resource Site created via GitHub Pages.</p>
+    </footer>
+
+</body>
+</html>
+
